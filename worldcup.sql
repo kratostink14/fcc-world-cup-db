@@ -134,82 +134,82 @@ ALTER TABLE ONLY public.teams ALTER COLUMN team_id SET DEFAULT nextval('public.t
 -- Data for Name: games; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.games VALUES (1, 2018, 'Final', 1, 2, 4, 2);
-INSERT INTO public.games VALUES (2, 2018, 'Third Place', 3, 4, 2, 0);
-INSERT INTO public.games VALUES (3, 2018, 'Semi-Final', 2, 4, 2, 1);
-INSERT INTO public.games VALUES (4, 2018, 'Semi-Final', 1, 3, 1, 0);
-INSERT INTO public.games VALUES (5, 2018, 'Quarter-Final', 2, 10, 3, 2);
-INSERT INTO public.games VALUES (6, 2018, 'Quarter-Final', 4, 12, 2, 0);
-INSERT INTO public.games VALUES (7, 2018, 'Quarter-Final', 3, 14, 2, 1);
-INSERT INTO public.games VALUES (8, 2018, 'Quarter-Final', 1, 16, 2, 0);
-INSERT INTO public.games VALUES (9, 2018, 'Eighth-Final', 4, 18, 2, 1);
-INSERT INTO public.games VALUES (10, 2018, 'Eighth-Final', 12, 20, 1, 0);
-INSERT INTO public.games VALUES (11, 2018, 'Eighth-Final', 3, 22, 3, 2);
-INSERT INTO public.games VALUES (12, 2018, 'Eighth-Final', 14, 24, 2, 0);
-INSERT INTO public.games VALUES (13, 2018, 'Eighth-Final', 2, 26, 2, 1);
-INSERT INTO public.games VALUES (14, 2018, 'Eighth-Final', 10, 28, 2, 1);
-INSERT INTO public.games VALUES (15, 2018, 'Eighth-Final', 16, 30, 2, 1);
-INSERT INTO public.games VALUES (16, 2018, 'Eighth-Final', 1, 32, 4, 3);
-INSERT INTO public.games VALUES (17, 2014, 'Final', 33, 32, 1, 0);
-INSERT INTO public.games VALUES (18, 2014, 'Third Place', 35, 14, 3, 0);
-INSERT INTO public.games VALUES (19, 2014, 'Semi-Final', 32, 35, 1, 0);
-INSERT INTO public.games VALUES (20, 2014, 'Semi-Final', 33, 14, 7, 1);
-INSERT INTO public.games VALUES (21, 2014, 'Quarter-Final', 35, 42, 1, 0);
-INSERT INTO public.games VALUES (22, 2014, 'Quarter-Final', 32, 3, 1, 0);
-INSERT INTO public.games VALUES (23, 2014, 'Quarter-Final', 14, 18, 2, 1);
-INSERT INTO public.games VALUES (24, 2014, 'Quarter-Final', 33, 1, 1, 0);
-INSERT INTO public.games VALUES (25, 2014, 'Eighth-Final', 14, 50, 2, 1);
-INSERT INTO public.games VALUES (26, 2014, 'Eighth-Final', 18, 16, 2, 0);
-INSERT INTO public.games VALUES (27, 2014, 'Eighth-Final', 1, 54, 2, 0);
-INSERT INTO public.games VALUES (28, 2014, 'Eighth-Final', 33, 56, 2, 1);
-INSERT INTO public.games VALUES (29, 2014, 'Eighth-Final', 35, 24, 2, 1);
-INSERT INTO public.games VALUES (30, 2014, 'Eighth-Final', 42, 60, 2, 1);
-INSERT INTO public.games VALUES (31, 2014, 'Eighth-Final', 32, 20, 1, 0);
-INSERT INTO public.games VALUES (32, 2014, 'Eighth-Final', 3, 64, 2, 1);
+INSERT INTO public.games VALUES (33, 2018, 'Final', 129, 130, 4, 2);
+INSERT INTO public.games VALUES (34, 2018, 'Third Place', 131, 132, 2, 0);
+INSERT INTO public.games VALUES (35, 2018, 'Semi-Final', 130, 132, 2, 1);
+INSERT INTO public.games VALUES (36, 2018, 'Semi-Final', 129, 131, 1, 0);
+INSERT INTO public.games VALUES (37, 2018, 'Quarter-Final', 130, 138, 3, 2);
+INSERT INTO public.games VALUES (38, 2018, 'Quarter-Final', 132, 140, 2, 0);
+INSERT INTO public.games VALUES (39, 2018, 'Quarter-Final', 131, 142, 2, 1);
+INSERT INTO public.games VALUES (40, 2018, 'Quarter-Final', 129, 144, 2, 0);
+INSERT INTO public.games VALUES (41, 2018, 'Eighth-Final', 132, 146, 2, 1);
+INSERT INTO public.games VALUES (42, 2018, 'Eighth-Final', 140, 148, 1, 0);
+INSERT INTO public.games VALUES (43, 2018, 'Eighth-Final', 131, 150, 3, 2);
+INSERT INTO public.games VALUES (44, 2018, 'Eighth-Final', 142, 152, 2, 0);
+INSERT INTO public.games VALUES (45, 2018, 'Eighth-Final', 130, 154, 2, 1);
+INSERT INTO public.games VALUES (46, 2018, 'Eighth-Final', 138, 156, 2, 1);
+INSERT INTO public.games VALUES (47, 2018, 'Eighth-Final', 144, 158, 2, 1);
+INSERT INTO public.games VALUES (48, 2018, 'Eighth-Final', 129, 160, 4, 3);
+INSERT INTO public.games VALUES (49, 2014, 'Final', 161, 160, 1, 0);
+INSERT INTO public.games VALUES (50, 2014, 'Third Place', 163, 142, 3, 0);
+INSERT INTO public.games VALUES (51, 2014, 'Semi-Final', 160, 163, 1, 0);
+INSERT INTO public.games VALUES (52, 2014, 'Semi-Final', 161, 142, 7, 1);
+INSERT INTO public.games VALUES (53, 2014, 'Quarter-Final', 163, 170, 1, 0);
+INSERT INTO public.games VALUES (54, 2014, 'Quarter-Final', 160, 131, 1, 0);
+INSERT INTO public.games VALUES (55, 2014, 'Quarter-Final', 142, 146, 2, 1);
+INSERT INTO public.games VALUES (56, 2014, 'Quarter-Final', 161, 129, 1, 0);
+INSERT INTO public.games VALUES (57, 2014, 'Eighth-Final', 142, 178, 2, 1);
+INSERT INTO public.games VALUES (58, 2014, 'Eighth-Final', 146, 144, 2, 0);
+INSERT INTO public.games VALUES (59, 2014, 'Eighth-Final', 129, 182, 2, 0);
+INSERT INTO public.games VALUES (60, 2014, 'Eighth-Final', 161, 184, 2, 1);
+INSERT INTO public.games VALUES (61, 2014, 'Eighth-Final', 163, 152, 2, 1);
+INSERT INTO public.games VALUES (62, 2014, 'Eighth-Final', 170, 188, 2, 1);
+INSERT INTO public.games VALUES (63, 2014, 'Eighth-Final', 160, 148, 1, 0);
+INSERT INTO public.games VALUES (64, 2014, 'Eighth-Final', 131, 192, 2, 1);
 
 
 --
 -- Data for Name: teams; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.teams VALUES (1, 'France');
-INSERT INTO public.teams VALUES (2, 'Croatia');
-INSERT INTO public.teams VALUES (3, 'Belgium');
-INSERT INTO public.teams VALUES (4, 'England');
-INSERT INTO public.teams VALUES (10, 'Russia');
-INSERT INTO public.teams VALUES (12, 'Sweden');
-INSERT INTO public.teams VALUES (14, 'Brazil');
-INSERT INTO public.teams VALUES (16, 'Uruguay');
-INSERT INTO public.teams VALUES (18, 'Colombia');
-INSERT INTO public.teams VALUES (20, 'Switzerland');
-INSERT INTO public.teams VALUES (22, 'Japan');
-INSERT INTO public.teams VALUES (24, 'Mexico');
-INSERT INTO public.teams VALUES (26, 'Denmark');
-INSERT INTO public.teams VALUES (28, 'Spain');
-INSERT INTO public.teams VALUES (30, 'Portugal');
-INSERT INTO public.teams VALUES (32, 'Argentina');
-INSERT INTO public.teams VALUES (33, 'Germany');
-INSERT INTO public.teams VALUES (35, 'Netherlands');
-INSERT INTO public.teams VALUES (42, 'Costa Rica');
-INSERT INTO public.teams VALUES (50, 'Chile');
-INSERT INTO public.teams VALUES (54, 'Nigeria');
-INSERT INTO public.teams VALUES (56, 'Algeria');
-INSERT INTO public.teams VALUES (60, 'Greece');
-INSERT INTO public.teams VALUES (64, 'United States');
+INSERT INTO public.teams VALUES (129, 'France');
+INSERT INTO public.teams VALUES (130, 'Croatia');
+INSERT INTO public.teams VALUES (131, 'Belgium');
+INSERT INTO public.teams VALUES (132, 'England');
+INSERT INTO public.teams VALUES (138, 'Russia');
+INSERT INTO public.teams VALUES (140, 'Sweden');
+INSERT INTO public.teams VALUES (142, 'Brazil');
+INSERT INTO public.teams VALUES (144, 'Uruguay');
+INSERT INTO public.teams VALUES (146, 'Colombia');
+INSERT INTO public.teams VALUES (148, 'Switzerland');
+INSERT INTO public.teams VALUES (150, 'Japan');
+INSERT INTO public.teams VALUES (152, 'Mexico');
+INSERT INTO public.teams VALUES (154, 'Denmark');
+INSERT INTO public.teams VALUES (156, 'Spain');
+INSERT INTO public.teams VALUES (158, 'Portugal');
+INSERT INTO public.teams VALUES (160, 'Argentina');
+INSERT INTO public.teams VALUES (161, 'Germany');
+INSERT INTO public.teams VALUES (163, 'Netherlands');
+INSERT INTO public.teams VALUES (170, 'Costa Rica');
+INSERT INTO public.teams VALUES (178, 'Chile');
+INSERT INTO public.teams VALUES (182, 'Nigeria');
+INSERT INTO public.teams VALUES (184, 'Algeria');
+INSERT INTO public.teams VALUES (188, 'Greece');
+INSERT INTO public.teams VALUES (192, 'United States');
 
 
 --
 -- Name: games_game_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.games_game_id_seq', 32, true);
+SELECT pg_catalog.setval('public.games_game_id_seq', 64, true);
 
 
 --
 -- Name: teams_team_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.teams_team_id_seq', 128, true);
+SELECT pg_catalog.setval('public.teams_team_id_seq', 192, true);
 
 
 --
